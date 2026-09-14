@@ -1,0 +1,11 @@
+Dual licensing: GPL-2.0 OR BSD-3-Clause
+
+The kernel driver sources in this repository are licensed under your choice of:
+
+  * GNU General Public License, version 2 only — see LICENSE.GPL-2.0
+  * 3-Clause BSD License — see LICENSE.BSD-3-Clause
+
+SPDX-License-Identifier: GPL-2.0 OR BSD-3-Clause
+
+Built kernel modules use MODULE_LICENSE("Dual BSD/GPL"), consistent with this
+dual-license intent and common practice for Linux dual-licensed drivers.
